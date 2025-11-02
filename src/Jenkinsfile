@@ -1,0 +1,17 @@
+pipeline {
+agent any
+stages {
+stage('build') {
+steps {
+echo 'build stage is running'
+// add build steps here if any
+}
+}
+stage('deploy') {
+steps {
+echo 'deploy stage is running'
+// example: push to Docker registry or trigger docker-compose up
+}
+}
+}
+}
